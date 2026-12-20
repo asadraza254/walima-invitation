@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-160 -42 320 84">
+  <defs>
+    <g id="petal">
+      <path d="M0-39Q6-23 16-20L0 0-16-20Q-6-23 0-39Z" fill="#0c5042" stroke="#c69a4c" stroke-width="1.5"/>
+      <path d="M0-29Q9-16 0-8-9-16 0-29" fill="#e3bc76"/>
+      <circle cy="-34" r="1.5" fill="#fae2a6"/>
+    </g>
+    <g id="wing" fill="#b68a3f">
+      <path d="M-160 0Q-104-2-44 0-103 2-160 0M-48 0Q-69-1-80-14-66-12-60-5M-61 0Q-78 1-86 10-72 10-61 0"/>
+      <path d="M-51-4q-9-5-10-10 9 1 10 10M-50 4q-9 7-17 8 5-8 17-8"/>
+      <circle cx="-45" r="2.5"/>
+      <circle cx="-88" cy="-6" r="1.7"/>
+      <circle cx="-74" cy="14" r="1.5"/>
+    </g>
+  </defs>
+  <use xlink:href="#wing"/>
+  <use xlink:href="#wing" transform="scale(-1 1)"/>
+  <g id="quarter">
+    <use xlink:href="#petal"/>
+    <use xlink:href="#petal" transform="rotate(45)"/>
+  </g>
+  <use xlink:href="#quarter" transform="rotate(90)"/>
+  <use xlink:href="#quarter" transform="rotate(180)"/>
+  <use xlink:href="#quarter" transform="rotate(270)"/>
+  <circle r="9" fill="#fff7df" stroke="#c69a4c" stroke-width="2"/>
+  <circle r="5" fill="#ba8a40"/>
+</svg>

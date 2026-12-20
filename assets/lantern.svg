@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 396">
+  <defs>
+    <linearGradient id="gold">
+      <stop stop-color="#886026"/>
+      <stop offset=".26" stop-color="#bf8d37"/>
+      <stop offset=".5" stop-color="#eace83"/>
+      <stop offset=".78" stop-color="#b68330"/>
+      <stop offset="1" stop-color="#885e25"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fffceb"/>
+      <stop offset=".72" stop-color="#ffedb0"/>
+      <stop offset="1" stop-color="#dfac4d"/>
+    </radialGradient>
+    <path id="star" d="M0-14Q1-1 8 0 1 1 0 14-1 1-8 0-1-1 0-14" fill="#c69741"/>
+    <pattern id="screen" width="8" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 6 4 0 8 6 4 12Z" fill="none" stroke="#a9732b"/>
+    </pattern>
+  </defs>
+  <g stroke="#b28232" fill="url(#gold)">
+    <path d="M80 0v204M19 0v136M143 0v89" fill="none" stroke-width="1.6"/>
+    <path d="M80 8v167M19 5v112M143 0v62" stroke-width="4" stroke-dasharray="1 10" stroke-linecap="round"/>
+    <path d="M80 64l5 10-5 10-5-10ZM80 123l6 13-6 13-6-13ZM19 73l4 8-4 8-4-8Z"/>
+    <circle cx="80" cy="162" r="4"/>
+    <circle cx="80" cy="180" r="7" fill="none" stroke-width="2"/>
+    <circle cx="80" cy="191" r="5"/>
+    <path d="M80 194c-4 14-30 11-26 34h52c4-23-22-20-26-34Z"/>
+    <path d="M62 225q-3-8 14-21m-6 21 8-18m2 18v-19m18 19q3-8-14-21m6 21-8-18" stroke="#fff0ce" fill="none" stroke-width="2"/>
+    <path d="M51 227h58l8 10H43Zm-4 12h66v6H47zM47 321h66v6H47zm-4 8h74l-12 9H55Zm14 12h46c-8 12-15 9-23 20-8-11-15-8-23-20Z"/>
+    <path d="M50 245h60v76H50z" fill="url(#light)" stroke-width="3"/>
+    <path d="M50 245h60v76H50z" fill="url(#screen)"/>
+    <path d="M64 317v-46q0-8 6-9 0-6 10-12 10 6 10 12 6 1 6 9v46Z" stroke-width="3" fill="url(#light)"/>
+    <path d="M60 245v76m40-76v76M80 359v20" fill="none" stroke-width="2"/>
+    <path d="M80 274q-3 11-9 12 6 1 9 12 3-11 9-12-6-1-9-12Z"/>
+    <circle cx="80" cy="365" r="4"/>
+    <path d="M80 373q-12 14 0 18 12-4 0-18Z"/>
+  </g>
+  <use xlink:href="#star" x="19" y="144"/>
+  <use xlink:href="#star" x="143" y="92"/>
+  <use xlink:href="#star" x="131" y="190"/>
+  <use xlink:href="#star" transform="translate(25 302) scale(.7)"/>
+</svg>
